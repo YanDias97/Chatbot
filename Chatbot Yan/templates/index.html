@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yan Bot - Banco Y.S.</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #e5ddd5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .chat-container { width: 400px; height: 600px; background: white; display: flex; flex-direction: column; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); overflow: hidden; }
+        .header { background: #075e54; color: white; padding: 15px; text-align: center; font-size: 1.2em; font-weight: bold; }
+        #chat-box { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+        .msg { max-width: 80%; padding: 10px; border-radius: 10px; font-size: 0.95em; }
+        .user-msg { align-self: flex-end; background: #dcf8c6; color: #000; }
+        .bot-msg { align-self: flex-start; background: #fff; border: 1px solid #ddd; color: #000; }
+        .input-area { display: flex; padding: 15px; background: #f0f0f0; border-top: 1px solid #ddd; }
+        input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 20px; outline: none; }
+        button { background: #075e54; color: white; border: none; padding: 10px 15px; margin-left: 10px; border-radius: 50%; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="header">Yan 🤖 - Banco Y.S.</div>
+        <div id="chat-box"></div>
+        <form id="chat-form" class="input-area">
+            <input type="text" id="pergunta" placeholder="Escreva a sua dúvida..." autocomplete="off">
+            <button type="submit">➤</button>
+        </form>
+    </div>
+
+    <script>
+        const chatForm = document.getElementById('chat-form');
+        const chatBox = document.getElementById('chat-box');
+
+        chatForm.onsubmit = async (e) => {
+            e.preventDefault();
+            const input = document.getElementById('pergunta');
+            const texto = input.value.trim();
+            if (!texto) return;
+
+            // Mostra a sua mensagem
+            chatBox.innerHTML += `<div class="msg user-msg">${texto}</div>`;
+            input.value = '';
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            // Pede resposta ao Python
+            const formData = new FormData();
+            formData.append('texto', texto);
+
+            try {
+                const res = await fetch('/perguntar', { method: 'POST', body: formData });
+                const data = await res.json();
+
+                // Mostra a resposta do Yan
+                chatBox.innerHTML += `<div class="msg bot-msg">${data.resposta}</div>`;
+                chatBox.scrollTop = chatBox.scrollHeight;
+            } catch (error) {
+                // Caso ocorra algum erro de conexão com o servidor
+                chatBox.innerHTML += `<div class="msg bot-msg" style="color: red;">Yan 🤖: Erro ao conectar com o servidor.</div>`;
+                chatBox.scrollTop = chatBox.scrollHeight;
+            }
+        };
+    </script>
+</body>
+</html>

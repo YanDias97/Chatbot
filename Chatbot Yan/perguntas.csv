@@ -1,0 +1,1165 @@
+frase,categoria
+oi,saudacao
+olá,saudacao
+ola,saudacao
+bom dia,saudacao
+boa tarde,saudacao
+boa noite,saudacao
+eai,saudacao
+fala,saudacao
+opa,saudacao
+oi tudo bem,saudacao
+olá tudo bem,saudacao
+eai tudo bem,saudacao
+fala comigo,saudacao
+opa tudo certo,saudacao
+oi chatbot,saudacao
+olá chatbot,saudacao
+oi banco,saudacao
+olá banco,saudacao
+bom dia banco,saudacao
+boa tarde banco,saudacao
+boa noite banco,saudacao
+oi preciso de ajuda,saudacao
+olá preciso de ajuda,saudacao
+oi tem alguém aí,saudacao
+olá tem alguém aí,saudacao
+fala chatbot,saudacao
+eai chatbot,saudacao
+opa chatbot,saudacao
+oi suporte,saudacao
+olá suporte,saudacao
+bom dia suporte,saudacao
+boa tarde suporte,saudacao
+boa noite suporte,saudacao
+oi atendimento,saudacao
+olá atendimento,saudacao
+fala atendimento,saudacao
+eai atendimento,saudacao
+opa atendimento,saudacao
+oi sistema,saudacao
+olá sistema,saudacao
+bom dia sistema,saudacao
+boa tarde sistema,saudacao
+boa noite sistema,saudacao
+oi quero ajuda,saudacao
+olá quero ajuda,saudacao
+eai quero ajuda,saudacao
+fala quero ajuda,saudacao
+opa quero ajuda,saudacao
+oi preciso falar,saudacao
+olá preciso falar,saudacao
+bom dia preciso falar,saudacao
+boa tarde preciso falar,saudacao
+boa noite preciso falar,saudacao
+oi alguem pode ajudar,saudacao
+olá alguem pode ajudar,saudacao
+eai alguem pode ajudar,saudacao
+fala alguem pode ajudar,saudacao
+opa alguem pode ajudar,saudacao
+oi tem suporte,saudacao
+olá tem suporte,saudacao
+bom dia tem suporte,saudacao
+boa tarde tem suporte,saudacao
+boa noite tem suporte,saudacao
+oi quero atendimento,saudacao
+olá quero atendimento,saudacao
+eai quero atendimento,saudacao
+fala quero atendimento,saudacao
+opa quero atendimento,saudacao
+oi preciso falar com alguém,saudacao
+olá preciso falar com alguém,saudacao
+bom dia preciso falar com alguém,saudacao
+boa tarde preciso falar com alguém,saudacao
+boa noite preciso falar com alguém,saudacao
+oi estou aqui,saudacao
+olá estou aqui,saudacao
+eai estou aqui,saudacao
+fala estou aqui,saudacao
+opa estou aqui,saudacao
+oi cheguei,saudacao
+olá cheguei,saudacao
+eai cheguei,saudacao
+fala cheguei,saudacao
+opa cheguei,saudacao
+oi pode me ajudar,saudacao
+olá pode me ajudar,saudacao
+bom dia pode me ajudar,saudacao
+boa tarde pode me ajudar,saudacao
+boa noite pode me ajudar,saudacao
+oi tudo certo,saudacao
+olá tudo certo,saudacao
+eai tudo certo,saudacao
+fala tudo certo,saudacao
+opa tudo certo,saudacao
+oi como vai,saudacao
+olá como vai,saudacao
+eai como vai,saudacao
+fala como vai,saudacao
+opa como vai,saudacao
+quero ver minha fatura,fatura
+qual o valor da minha fatura,fatura
+consultar fatura,fatura
+ver fatura do cartao,fatura
+fatura atual,fatura
+fatura do mes,fatura
+quanto devo na fatura,fatura
+valor da fatura,fatura
+segunda via da fatura,fatura
+fatura venceu,fatura
+ver minha conta do cartao,fatura
+consultar valor da fatura,fatura
+quanto está minha fatura,fatura
+quero saber minha fatura,fatura
+me mostra a fatura,fatura
+fatura do cartao de credito,fatura
+como ver fatura,fatura
+como consultar fatura,fatura
+fatura detalhada,fatura
+ver detalhes da fatura,fatura
+quanto tenho que pagar,fatura
+qual o total da fatura,fatura
+quanto falta pagar,fatura
+fatura aberta,fatura
+fatura fechada,fatura
+data de vencimento da fatura,fatura
+quando vence minha fatura,fatura
+ver vencimento da fatura,fatura
+consultar vencimento,fatura
+quero pagar a fatura,fatura
+emitir fatura,fatura
+gerar fatura,fatura
+baixar fatura,fatura
+imprimir fatura,fatura
+fatura online,fatura
+fatura digital,fatura
+fatura atrasada,fatura
+minha fatura atrasou,fatura
+juros da fatura,fatura
+encargos da fatura,fatura
+ver compras da fatura,fatura
+detalhes das compras,fatura
+extrato da fatura,fatura
+itens da fatura,fatura
+movimentações da fatura,fatura
+consultar extrato,fatura
+ver extrato do cartao,fatura
+compras do cartao,fatura
+lista de compras,fatura
+gastos do cartao,fatura
+quanto gastei,fatura
+resumo da fatura,fatura
+fatura parcial,fatura
+fechamento da fatura,fatura
+quando fecha a fatura,fatura
+data de fechamento,fatura
+fechamento do cartao,fatura
+fatura em aberto,fatura
+valor em aberto,fatura
+saldo da fatura,fatura
+saldo devedor,fatura
+ver saldo da fatura,fatura
+consultar saldo da fatura,fatura
+fatura paga,fatura
+confirmar pagamento da fatura,fatura
+paguei a fatura,fatura
+fatura quitada,fatura
+status da fatura,fatura
+ver status da fatura,fatura
+fatura pendente,fatura
+fatura em atraso,fatura
+fatura futura,fatura
+proxima fatura,fatura
+fatura anterior,fatura
+historico de faturas,fatura
+ver faturas antigas,fatura
+consultar historico,fatura
+minhas faturas,fatura
+todas as faturas,fatura
+fatura do mes passado,fatura
+fatura do mes atual,fatura
+fatura do proximo mes,fatura
+parcelamento da fatura,fatura
+parcelar fatura,fatura
+dividir fatura,fatura
+negociar fatura,fatura
+acordo de fatura,fatura
+renegociar fatura,fatura
+limite da fatura,fatura
+valor minimo da fatura,fatura
+pagar valor minimo,fatura
+minimo da fatura,fatura
+quanto é o minimo,fatura
+fatura alta,fatura
+fatura muito cara,fatura
+valor alto da fatura,fatura
+erro na fatura,fatura
+problema na fatura,fatura
+fatura incorreta,fatura
+obrigado,agradecimento
+valeu,agradecimento
+muito obrigado,agradecimento
+agradeço,agradecimento
+vlw,agradecimento
+obrigado pela ajuda,agradecimento
+valeu pela ajuda,agradecimento
+muito obrigado mesmo,agradecimento
+agradecido,agradecimento
+agradeço pela ajuda,agradecimento
+valeu mesmo,agradecimento
+obrigado viu,agradecimento
+muito obrigado viu,agradecimento
+agradeço demais,agradecimento
+valeu demais,agradecimento
+obrigado por tudo,agradecimento
+agradeço por tudo,agradecimento
+valeu por tudo,agradecimento
+muito obrigado por tudo,agradecimento
+agradecido pela atenção,agradecimento
+obrigado pela atenção,agradecimento
+valeu pela atenção,agradecimento
+agradeço pela atenção,agradecimento
+obrigado pelo suporte,agradecimento
+valeu pelo suporte,agradecimento
+agradeço pelo suporte,agradecimento
+muito obrigado pelo suporte,agradecimento
+valeu mesmo pela ajuda,agradecimento
+obrigado mesmo pela ajuda,agradecimento
+agradeço mesmo pela ajuda,agradecimento
+valeu pela resposta,agradecimento
+obrigado pela resposta,agradecimento
+agradeço pela resposta,agradecimento
+muito obrigado pela resposta,agradecimento
+valeu pela explicação,agradecimento
+obrigado pela explicação,agradecimento
+agradeço pela explicação,agradecimento
+muito obrigado pela explicação,agradecimento
+valeu pela orientação,agradecimento
+obrigado pela orientação,agradecimento
+agradeço pela orientação,agradecimento
+muito obrigado pela orientação,agradecimento
+valeu pela informação,agradecimento
+obrigado pela informação,agradecimento
+agradeço pela informação,agradecimento
+muito obrigado pela informação,agradecimento
+valeu por esclarecer,agradecimento
+obrigado por esclarecer,agradecimento
+agradeço por esclarecer,agradecimento
+muito obrigado por esclarecer,agradecimento
+valeu pela ajuda rápida,agradecimento
+obrigado pela ajuda rápida,agradecimento
+agradeço pela ajuda rápida,agradecimento
+muito obrigado pela ajuda rápida,agradecimento
+valeu pela atenção dada,agradecimento
+obrigado pela atenção dada,agradecimento
+agradeço pela atenção dada,agradecimento
+muito obrigado pela atenção dada,agradecimento
+valeu pela paciência,agradecimento
+obrigado pela paciência,agradecimento
+agradeço pela paciência,agradecimento
+muito obrigado pela paciência,agradecimento
+valeu pela colaboração,agradecimento
+obrigado pela colaboração,agradecimento
+agradeço pela colaboração,agradecimento
+muito obrigado pela colaboração,agradecimento
+valeu pela disposição,agradecimento
+obrigado pela disposição,agradecimento
+agradeço pela disposição,agradecimento
+muito obrigado pela disposição,agradecimento
+valeu pela ajuda prestada,agradecimento
+obrigado pela ajuda prestada,agradecimento
+agradeço pela ajuda prestada,agradecimento
+muito obrigado pela ajuda prestada,agradecimento
+valeu pela solução,agradecimento
+obrigado pela solução,agradecimento
+agradeço pela solução,agradecimento
+muito obrigado pela solução,agradecimento
+valeu pela resolução,agradecimento
+obrigado pela resolução,agradecimento
+agradeço pela resolução,agradecimento
+muito obrigado pela resolução,agradecimento
+valeu pela assistência,agradecimento
+obrigado pela assistência,agradecimento
+agradeço pela assistência,agradecimento
+muito obrigado pela assistência,agradecimento
+valeu pela ajuda recebida,agradecimento
+obrigado pela ajuda recebida,agradecimento
+agradeço pela ajuda recebida,agradecimento
+muito obrigado pela ajuda recebida,agradecimento
+valeu pela ajuda de vocês,agradecimento
+obrigado pela ajuda de vocês,agradecimento
+agradeço pela ajuda de vocês,agradecimento
+muito obrigado pela ajuda de vocês,agradecimento
+qual meu limite,limite
+ver limite,limite
+consultar limite,limite
+limite disponivel,limite
+quanto tenho de limite,limite
+aumentar limite,limite
+pedir aumento de limite,limite
+limite baixo,limite
+limite insuficiente,limite
+meu limite acabou,limite
+quanto posso gastar,limite
+limite atual,limite
+limite restante,limite
+limite usado,limite
+limite maximo,limite
+ver limite do cartao,limite
+consultar limite do cartao,limite
+quanto é meu limite,limite
+quanto tenho disponivel,limite
+ver limite disponivel,limite
+quanto ainda tenho de limite,limite
+limite total,limite
+limite liberado,limite
+limite aprovado,limite
+limite bloqueado,limite
+limite nao aparece,limite
+problema com limite,limite
+erro no limite,limite
+limite zerado,limite
+limite negativo,limite
+limite nao liberado,limite
+quero aumentar meu limite,limite
+como aumentar limite,limite
+solicitar aumento de limite,limite
+pedido de aumento de limite,limite
+quero mais limite,limite
+limite pequeno,limite
+limite muito baixo,limite
+limite insuficiente para compra,limite
+limite nao suficiente,limite
+nao tenho limite,limite
+sem limite disponivel,limite
+limite cheio,limite
+limite esgotado,limite
+limite atingido,limite
+limite ultrapassado,limite
+gastei todo limite,limite
+limite comprometido,limite
+limite usado todo,limite
+limite consumido,limite
+quanto de limite usei,limite
+ver limite utilizado,limite
+consultar limite usado,limite
+limite de credito,limite
+limite do cartao de credito,limite
+limite do meu cartao,limite
+limite da conta,limite
+limite da conta corrente,limite
+limite da conta digital,limite
+limite disponivel agora,limite
+limite atual do cartao,limite
+limite restante do cartao,limite
+quanto falta de limite,limite
+ver quanto resta de limite,limite
+consultar quanto resta de limite,limite
+limite para compra,limite
+limite para gastar,limite
+limite para uso,limite
+limite para pagamento,limite
+limite para transacao,limite
+limite diario,limite
+limite mensal,limite
+limite por compra,limite
+limite por transacao,limite
+limite por dia,limite
+limite por mes,limite
+alterar limite,limite
+mudar limite,limite
+ajustar limite,limite
+configurar limite,limite
+definir limite,limite
+reduzir limite,limite
+diminuir limite,limite
+baixar limite,limite
+limitar gastos,limite
+controle de limite,limite
+gerenciar limite,limite
+controle de credito,limite
+gerenciar credito,limite
+limite automatico,limite
+limite pre aprovado,limite
+limite emergencial,limite
+limite extra,limite
+limite adicional,limite
+limite liberado automaticamente,limite
+quando aumenta meu limite,limite
+quando libera limite,limite
+quando atualiza limite,limite
+cartao bloqueado,bloqueio
+bloquear cartao,bloqueio
+desbloquear cartao,bloqueio
+meu cartao nao funciona,bloqueio
+cartao recusado,bloqueio
+cartao negado,bloqueio
+bloqueio por seguranca,bloqueio
+cartao travado,bloqueio
+nao consigo usar cartao,bloqueio
+erro no cartao,bloqueio
+cartao bloqueou sozinho,bloqueio
+falha no cartao,bloqueio
+cartao suspenso,bloqueio
+nao passa cartao,bloqueio
+resolver bloqueio,bloqueio
+cartao bloqueado temporariamente,bloqueio
+cartao bloqueado permanentemente,bloqueio
+cartao foi bloqueado,bloqueio
+meu cartao foi bloqueado,bloqueio
+por que meu cartao foi bloqueado,bloqueio
+motivo do bloqueio,bloqueio
+ver motivo do bloqueio,bloqueio
+consultar bloqueio,bloqueio
+status do bloqueio,bloqueio
+bloqueio ativo,bloqueio
+bloqueio pendente,bloqueio
+bloqueio do cartao,bloqueio
+bloquear meu cartao agora,bloqueio
+quero bloquear cartao,bloqueio
+preciso bloquear cartao,bloqueio
+como bloquear cartao,bloqueio
+bloquear cartao roubado,bloqueio
+bloquear cartao perdido,bloqueio
+bloquear cartao imediatamente,bloqueio
+bloquear cartao urgente,bloqueio
+desbloquear meu cartao,bloqueio
+quero desbloquear cartao,bloqueio
+preciso desbloquear cartao,bloqueio
+como desbloquear cartao,bloqueio
+desbloquear cartao agora,bloqueio
+desbloquear cartao urgente,bloqueio
+me ajuda a desbloquear cartao,bloqueio
+nao consigo desbloquear cartao,bloqueio
+erro ao desbloquear cartao,bloqueio
+problema ao desbloquear cartao,bloqueio
+cartao nao desbloqueia,bloqueio
+cartao continua bloqueado,bloqueio
+bloqueio nao sai,bloqueio
+bloqueio nao resolve,bloqueio
+cartao bloqueado sem motivo,bloqueio
+bloqueio indevido,bloqueio
+bloqueio errado,bloqueio
+bloqueio inesperado,bloqueio
+bloqueio suspeito,bloqueio
+bloqueio por tentativa,bloqueio
+bloqueio por senha errada,bloqueio
+bloqueio por seguranca do banco,bloqueio
+bloqueio automatico,bloqueio
+bloqueio preventivo,bloqueio
+bloqueio temporario,bloqueio
+bloqueio definitivo,bloqueio
+bloqueio do sistema,bloqueio
+bloqueio no aplicativo,bloqueio
+bloqueio na conta,bloqueio
+bloqueio no cartao de credito,bloqueio
+bloqueio no cartao de debito,bloqueio
+cartao nao autoriza,bloqueio
+transacao negada,bloqueio
+compra recusada,bloqueio
+pagamento recusado,bloqueio
+erro de autorizacao,bloqueio
+falha na transacao,bloqueio
+nao autorizou compra,bloqueio
+nao autorizou pagamento,bloqueio
+cartao invalido,bloqueio
+cartao desativado,bloqueio
+cartao inativo,bloqueio
+cartao desabilitado,bloqueio
+cartao cancelado,bloqueio
+cartao restrito,bloqueio
+cartao com restricao,bloqueio
+conta bloqueada,bloqueio
+bloqueio na conta,bloqueio
+conta suspensa,bloqueio
+conta travada,bloqueio
+nao consigo acessar conta,bloqueio
+acesso bloqueado,bloqueio
+login bloqueado,bloqueio
+usuario bloqueado,bloqueio
+bloqueio de acesso,bloqueio
+bloqueio por tentativa de login,bloqueio
+bloqueio por erro de senha,bloqueio
+bloqueio por seguranca de acesso,bloqueio
+bloqueio no login,bloqueio
+erro de login,bloqueio
+problema de acesso,bloqueio
+perdi meu cartao,cartao
+cartao roubado,cartao
+segunda via cartao,cartao
+emitir novo cartao,cartao
+solicitar cartao,cartao
+cartao vencido,cartao
+cartao danificado,cartao
+novo cartao,cartao
+reemitir cartao,cartao
+cartao extraviado,cartao
+meu cartao nao chegou,cartao
+cartao nao entregue,cartao
+nao recebi meu cartao,cartao
+prazo do cartao,cartao
+quando chega meu cartao,cartao
+tempo de entrega do cartao,cartao
+status do cartao,cartao
+acompanhar entrega do cartao,cartao
+rastrear cartao,cartao
+cartao em transporte,cartao
+cartao em entrega,cartao
+cartao atrasado,cartao
+problema na entrega do cartao,cartao
+erro na entrega do cartao,cartao
+endereco errado cartao,cartao
+trocar endereco de entrega,cartao
+atualizar endereco cartao,cartao
+cartao retornou,bloqueio
+cartao devolvido,bloqueio
+reenviar cartao,cartao
+enviar novamente cartao,cartao
+pedir outro cartao,cartao
+novo cartao solicitado,cartao
+cartao aprovado,cartao
+cartao recusado na solicitacao,cartao
+cartao negado na solicitacao,cartao
+analise de cartao,cartao
+status da solicitacao do cartao,cartao
+pedido de cartao,cartao
+solicitei cartao,cartao
+ativar cartao,cartao
+ativacao do cartao,cartao
+como ativar cartao,cartao
+nao consigo ativar cartao,cartao
+erro ao ativar cartao,cartao
+cartao nao ativa,cartao
+ativar cartao novo,cartao
+ativar cartao recebido,cartao
+cartao virtual,cartao
+usar cartao virtual,cartao
+como gerar cartao virtual,cartao
+cartao digital,cartao
+cartao online,cartao
+cartao fisico,cartao
+diferenca cartao virtual e fisico,cartao
+tipos de cartao,cartao
+cartao de credito,cartao
+cartao de debito,cartao
+cartao multiplo,cartao
+cartao internacional,cartao
+cartao nacional,cartao
+cartao adicional,cartao
+pedir cartao adicional,cartao
+segundo cartao,cartao
+cartao extra,cartao
+cartao para dependente,cartao
+nome no cartao,cartao
+alterar nome no cartao,cartao
+cartao com nome errado,cartao
+dados do cartao,cartao
+informacoes do cartao,cartao
+ver dados do cartao,cartao
+numero do cartao,cartao
+codigo do cartao,cartao
+validade do cartao,cartao
+cvv do cartao,cartao
+cartao nao funciona online,cartao
+cartao nao passa na internet,cartao
+erro no cartao online,cartao
+problema com cartao online,cartao
+cartao recusado online,cartao
+compra online com cartao,cartao
+usar cartao na internet,cartao
+liberar cartao para compra online,cartao
+seguranca do cartao,cartao
+proteger cartao,cartao
+seguranca do cartao de credito,cartao
+uso indevido do cartao,cartao
+compra suspeita no cartao,cartao
+cartao clonado,cartao
+fraude no cartao,cartao
+cartao hackeado,cartao
+problema com cartao,cartao
+erro no cartao,cartao
+duvida sobre cartao,cartao
+informacao sobre cartao,cartao
+consultar saldo,saldo
+ver saldo,saldo
+saldo da conta,saldo
+quanto tenho na conta,saldo
+saldo atual,saldo
+ver dinheiro na conta,saldo
+saldo disponivel,saldo
+saldo atualizado,saldo
+quanto tenho hoje,saldo
+quanto tenho agora,saldo
+ver saldo agora,saldo
+consultar saldo agora,saldo
+me mostra meu saldo,saldo
+quero ver meu saldo,saldo
+ver saldo da conta corrente,saldo
+saldo da conta digital,saldo
+saldo da conta bancaria,saldo
+quanto tenho de saldo,saldo
+saldo total,saldo
+saldo restante,saldo
+saldo livre,saldo
+saldo em conta,saldo
+saldo disponivel para uso,saldo
+quanto posso usar,saldo
+quanto tenho disponivel,saldo
+quanto posso gastar,saldo
+saldo para gastar,saldo
+saldo para uso,saldo
+ver saldo disponivel,saldo
+consultar saldo disponivel,saldo
+saldo bloqueado,saldo
+saldo retido,saldo
+saldo indisponivel,saldo
+saldo nao disponivel,saldo
+problema com saldo,saldo
+erro no saldo,saldo
+saldo incorreto,saldo
+saldo errado,saldo
+saldo divergente,saldo
+saldo nao atualizado,saldo
+saldo nao mudou,saldo
+saldo atrasado,saldo
+atualizar saldo,saldo
+saldo atualizado agora,saldo
+quero atualizar saldo,saldo
+recarregar saldo,saldo
+movimentacao da conta,saldo
+extrato da conta,saldo
+ver extrato,saldo
+consultar extrato,saldo
+ver movimentacoes,saldo
+consultar movimentacoes,saldo
+historico da conta,saldo
+historico de saldo,saldo
+saldo anterior,saldo
+saldo do dia,saldo
+saldo semanal,saldo
+saldo mensal,saldo
+saldo do mes,saldo
+saldo da semana,saldo
+saldo de ontem,saldo
+saldo de hoje,saldo
+saldo negativo,saldo
+saldo positivo,saldo
+saldo zerado,saldo
+conta zerada,saldo
+sem saldo,saldo
+sem dinheiro na conta,saldo
+nao tenho saldo,saldo
+saldo insuficiente,saldo
+saldo baixo,saldo
+saldo muito baixo,saldo
+saldo alto,saldo
+saldo elevado,saldo
+saldo grande,saldo
+valor na conta,saldo
+dinheiro na conta,saldo
+quanto dinheiro tenho,saldo
+quanto dinheiro tenho na conta,saldo
+ver valor na conta,saldo
+consultar valor na conta,saldo
+saldo da conta corrente agora,saldo
+saldo atualizado da conta,saldo
+quanto tem na minha conta,saldo
+me fala meu saldo,saldo
+me diga meu saldo,saldo
+saldo online,saldo
+saldo no aplicativo,saldo
+saldo no app,saldo
+ver saldo no app,saldo
+consultar saldo no app,saldo
+saldo via aplicativo,saldo
+saldo via celular,saldo
+saldo no banco,saldo
+consultar saldo no banco,saldo
+ver saldo no banco,saldo
+saldo em tempo real,saldo
+saldo instantaneo,saldo
+fazer pagamento,pagamento
+como pagar conta,pagamento
+pagar boleto,pagamento
+pagamento recusado,pagamento
+erro ao pagar,pagamento
+pagar fatura,pagamento
+confirmar pagamento,pagamento
+pagamento pendente,pagamento
+nao consigo pagar,pagamento
+falha no pagamento,pagamento
+pagar agora,pagamento
+pagamento atrasado,pagamento
+boleto nao paga,pagamento
+pagamento online,pagamento
+realizar pagamento,pagamento
+efetuar pagamento,pagamento
+processar pagamento,pagamento
+executar pagamento,pagamento
+quero pagar conta,pagamento
+quero pagar boleto,pagamento
+preciso pagar conta,pagamento
+preciso pagar boleto,pagamento
+como faço pagamento,pagamento
+como realizar pagamento,pagamento
+como efetuar pagamento,pagamento
+pagamento nao funciona,pagamento
+erro no pagamento,pagamento
+problema no pagamento,pagamento
+pagamento nao processado,pagamento
+pagamento nao concluido,pagamento
+pagamento nao autorizado,pagamento
+pagamento negado,pagamento
+pagamento rejeitado,pagamento
+transacao de pagamento,pagamento
+pagamento via app,pagamento
+pagamento pelo celular,pagamento
+pagamento pelo aplicativo,pagamento
+pagar pelo app,pagamento
+pagar via aplicativo,pagamento
+pagar pelo banco,pagamento
+pagar conta online,pagamento
+pagar boleto online,pagamento
+pagamento de contas,pagamento
+pagamento de boleto,pagamento
+pagamento de fatura,pagamento
+pagamento de servicos,pagamento
+pagar agua,pagamento
+pagar luz,pagamento
+pagar internet,pagamento
+pagar telefone,pagamento
+pagar aluguel,pagamento
+pagar contas atrasadas,pagamento
+pagar contas pendentes,pagamento
+pagar dividas,pagamento
+pagar despesas,pagamento
+pagar taxa,pagamento
+pagar mensalidade,pagamento
+pagamento automatico,pagamento
+debito automatico,pagamento
+ativar debito automatico,pagamento
+configurar pagamento automatico,pagamento
+cancelar pagamento automatico,pagamento
+parar debito automatico,pagamento
+programar pagamento,pagamento
+agendar pagamento,pagamento
+pagamento agendado,pagamento
+ver pagamento agendado,pagamento
+consultar pagamento,pagamento
+ver historico de pagamento,pagamento
+historico de pagamentos,pagamento
+pagamentos realizados,pagamento
+pagamentos pendentes,pagamento
+status do pagamento,pagamento
+ver status do pagamento,pagamento
+confirmacao de pagamento,pagamento
+comprovante de pagamento,pagamento
+gerar comprovante,pagamento
+baixar comprovante,pagamento
+imprimir comprovante,pagamento
+enviar comprovante,pagamento
+pagamento duplicado,pagamento
+pagamento em duplicidade,pagamento
+cobranca duplicada,pagamento
+pagamento indevido,pagamento
+estornar pagamento,pagamento
+cancelar pagamento,pagamento
+reverter pagamento,pagamento
+problema com pagamento,pagamento
+erro ao processar pagamento,pagamento
+falha na transacao,pagamento
+pagamento lento,pagamento
+pagamento nao caiu,pagamento
+pagamento nao confirmado,pagamento
+pagamento em analise,pagamento
+pagamento processando,pagamento
+tempo de processamento pagamento,pagamento
+fazer pix,pix
+como fazer pix,pix
+pix nao funciona,pix
+erro no pix,pix
+pix recusado,pix
+enviar pix,pix
+receber pix,pix
+pix atrasado,pix
+problema com pix,pix
+pix caiu,pix
+pix nao caiu,pix
+transferencia pix,pix
+pix errado,pix
+cancelar pix,pix
+pix pendente,pix
+quero fazer pix,pix
+preciso fazer pix,pix
+como enviar pix,pix
+como receber pix,pix
+pix pelo app,pix
+pix pelo celular,pix
+pix online,pix
+pix instantaneo,pix
+pix imediato,pix
+pix rapido,pix
+pix 24 horas,pix
+pix nao chegou,pix
+pix nao recebido,pix
+pix nao enviado,pix
+pix nao concluido,pix
+pix nao processado,pix
+pix nao autorizado,pix
+pix negado,pix
+pix rejeitado,pix
+falha no pix,pix
+erro na transferencia pix,pix
+problema na transferencia,pix
+transferencia nao realizada,pix
+transferencia recusada,pix
+transferencia negada,pix
+transferencia falhou,pix
+transferencia nao concluida,pix
+transferencia pendente,pix
+transferencia atrasada,pix
+transferencia nao caiu,pix
+transferencia nao confirmada,pix
+chave pix,pix
+cadastrar chave pix,pix
+registrar chave pix,pix
+criar chave pix,pix
+excluir chave pix,pix
+remover chave pix,pix
+alterar chave pix,pix
+trocar chave pix,pix
+ver chave pix,pix
+consultar chave pix,pix
+minhas chaves pix,pix
+chave pix nao funciona,pix
+erro na chave pix,pix
+problema com chave pix,pix
+tipo de chave pix,pix
+cpf como chave pix,pix
+email como chave pix,pix
+telefone como chave pix,pix
+chave aleatoria pix,pix
+pix para cpf,pix
+pix para email,pix
+pix para telefone,pix
+pix para chave aleatoria,pix
+enviar pix para alguem,pix
+receber pix de alguem,pix
+pix para outra pessoa,pix
+pix para outra conta,pix
+pix entre contas,pix
+pix interno,pix
+pix externo,pix
+limite pix,pix
+limite diario pix,pix
+limite de transferencia pix,pix
+valor maximo pix,pix
+valor minimo pix,pix
+pix acima do limite,pix
+pix bloqueado,pix
+bloqueio de pix,pix
+seguranca pix,pix
+pix suspeito,pix
+pix fraudulento,pix
+pix duplicado,pix
+pix em duplicidade,pix
+estornar pix,pix
+reverter pix,pix
+cancelar transferencia pix,pix
+comprovante pix,pix
+gerar comprovante pix,pix
+baixar comprovante pix,pix
+enviar comprovante pix,pix
+status do pix,pix
+ver status do pix,pix
+pix em processamento,pix
+tempo de pix,pix
+taxas do banco,tarifas
+cobranca indevida,tarifas
+tarifa alta,tarifas
+taxa do cartao,tarifas
+juros do cartao,tarifas
+quanto de juros,tarifas
+tarifas bancarias,tarifas
+cobranca estranha,tarifas
+taxa mensal,tarifas
+valor de tarifa,tarifas
+tarifa abusiva,tarifas
+juros altos,tarifas
+taxa inesperada,tarifas
+cobranca duplicada,tarifas
+taxa extra,tarifas
+quais tarifas eu pago,tarifas
+ver tarifas,tarifas
+consultar tarifas,tarifas
+detalhes das tarifas,tarifas
+lista de tarifas,tarifas
+tarifas da conta,tarifas
+tarifas do cartao,tarifas
+taxas da conta,tarifas
+taxas bancarias,tarifas
+taxas do banco digital,tarifas
+quanto custa o cartao,tarifas
+custo do cartao,tarifas
+anuidade do cartao,tarifas
+valor da anuidade,tarifas
+anuidade gratuita,tarifas
+tenho que pagar anuidade,tarifas
+isencao de anuidade,tarifas
+taxa de manutencao,tarifas
+custo de manutencao da conta,tarifas
+taxa de servico,tarifas
+custo de servicos,tarifas
+tarifa de saque,tarifas
+taxa de saque,tarifas
+custo para sacar,tarifas
+tarifa de transferencia,tarifas
+taxa de transferencia,tarifas
+custo de transferencia,tarifas
+tarifa de pix,tarifas
+taxa de pix,tarifas
+pix tem taxa,tarifas
+tarifa de pagamento,tarifas
+taxa de pagamento,tarifas
+custo de pagamento,tarifas
+tarifa de boleto,tarifas
+taxa de boleto,tarifas
+custo de boleto,tarifas
+juros por atraso,tarifas
+taxa por atraso,tarifas
+multa por atraso,tarifas
+encargos por atraso,tarifas
+juros da fatura,tarifas
+taxa da fatura,tarifas
+custo da fatura,tarifas
+tarifa de credito,tarifas
+taxa de credito,tarifas
+juros do credito,tarifas
+custo do credito,tarifas
+taxa de financiamento,tarifas
+juros do financiamento,tarifas
+custo do financiamento,tarifas
+tarifa internacional,tarifas
+taxa internacional,tarifas
+custo de compra internacional,tarifas
+taxa de cambio,tarifas
+taxa de conversao,tarifas
+taxa de moeda estrangeira,tarifas
+taxa de IOF,tarifas
+valor do IOF,tarifas
+cobranca de IOF,tarifas
+problema com tarifa,tarifas
+erro na tarifa,tarifas
+tarifa incorreta,tarifas
+cobranca errada,tarifas
+tarifa nao reconhecida,tarifas
+cobranca desconhecida,tarifas
+nao reconheco essa tarifa,tarifas
+nao reconheco essa cobranca,tarifas
+reclamar de tarifa,tarifas
+contestar tarifa,tarifas
+discutir cobranca,tarifas
+cancelar tarifa,tarifas
+remover tarifa,tarifas
+estornar tarifa,tarifas
+reembolso de tarifa,tarifas
+devolver tarifa,tarifas
+tarifa devolvida,tarifas
+tarifa estornada,tarifas
+ver historico de tarifas,tarifas
+consultar historico de tarifas,tarifas
+tarifas cobradas,tarifas
+cancelar conta,cancelamento
+cancelar cartao,cancelamento
+encerrar conta,cancelamento
+quero cancelar,cancelamento
+cancelar servico,cancelamento
+fechar conta,cancelamento
+cancelamento do cartao,cancelamento
+cancelar banco,cancelamento
+quero encerrar minha conta,cancelamento
+preciso cancelar minha conta,cancelamento
+como cancelar conta,cancelamento
+como encerrar conta,cancelamento
+como cancelar cartao,cancelamento
+como cancelar servico,cancelamento
+cancelar agora,cancelamento
+cancelamento imediato,cancelamento
+encerramento imediato,cancelamento
+cancelar conta agora,cancelamento
+cancelar cartao agora,cancelamento
+cancelar servico agora,cancelamento
+nao quero mais conta,cancelamento
+nao quero mais cartao,cancelamento
+nao quero mais usar o banco,cancelamento
+encerrar relacionamento,cancelamento
+parar de usar conta,cancelamento
+excluir conta,cancelamento
+deletar conta,cancelamento
+remover conta,cancelamento
+apagar conta,cancelamento
+cancelar cadastro,cancelamento
+excluir cadastro,cancelamento
+remover cadastro,cancelamento
+apagar cadastro,cancelamento
+cancelar assinatura,cancelamento
+cancelar plano,cancelamento
+encerrar plano,cancelamento
+cancelar servico contratado,cancelamento
+cancelar produto,cancelamento
+encerrar servico,cancelamento
+parar servico,cancelamento
+cancelar debito automatico,cancelamento
+parar debito automatico,cancelamento
+cancelar pagamento automatico,cancelamento
+cancelar cobranca automatica,cancelamento
+cancelar cobranca,cancelamento
+cancelar fatura,cancelamento
+cancelar compra,cancelamento
+cancelar transacao,cancelamento
+cancelar operacao,cancelamento
+cancelar pedido,cancelamento
+cancelamento solicitado,cancelamento
+status do cancelamento,cancelamento
+ver status do cancelamento,cancelamento
+cancelamento pendente,cancelamento
+cancelamento em andamento,cancelamento
+cancelamento aprovado,cancelamento
+cancelamento negado,cancelamento
+cancelamento recusado,cancelamento
+erro ao cancelar,cancelamento
+problema ao cancelar,cancelamento
+nao consigo cancelar,cancelamento
+falha no cancelamento,cancelamento
+cancelamento nao funciona,cancelamento
+cancelamento nao concluido,cancelamento
+cancelamento nao realizado,cancelamento
+cancelamento nao processado,cancelamento
+cancelamento nao autorizado,cancelamento
+cancelamento indevido,cancelamento
+cancelamento errado,cancelamento
+cancelamento duplicado,cancelamento
+cancelamento em duplicidade,cancelamento
+estornar cancelamento,cancelamento
+reverter cancelamento,cancelamento
+cancelar cancelamento,cancelamento
+desfazer cancelamento,cancelamento
+confirmar cancelamento,cancelamento
+comprovante de cancelamento,cancelamento
+gerar comprovante de cancelamento,cancelamento
+baixar comprovante de cancelamento,cancelamento
+enviar comprovante de cancelamento,cancelamento
+historico de cancelamentos,cancelamento
+ver cancelamentos,cancelamento
+consultar cancelamentos,cancelamento
+cancelamentos realizados,cancelamento
+cancelamentos pendentes,cancelamento
+cancelamento de conta corrente,cancelamento
+cancelamento de conta digital,cancelamento
+cancelamento de cartao de credito,cancelamento
+cancelamento de cartao de debito,cancelamento
+cancelamento definitivo,cancelamento
+cancelamento temporario,cancelamento
+cancelamento automatico,cancelamento
+cancelamento manual,cancelamento
+tempo de cancelamento,cancelamento
+prazo de cancelamento,cancelamento
+quando cancela,cancelamento
+quanto tempo para cancelar,cancelamento
+problema no app,suporte
+app nao funciona,suporte
+erro no aplicativo,suporte
+nao consigo acessar,suporte
+app travando,suporte
+suporte tecnico,suporte
+preciso de ajuda,suporte
+falar com atendente,suporte
+quero falar com suporte,suporte
+preciso de atendimento,suporte
+ajuda com aplicativo,suporte
+erro no sistema,suporte
+problema no sistema,suporte
+sistema nao funciona,suporte
+falha no sistema,suporte
+nao consigo usar o app,suporte
+app com erro,suporte
+erro desconhecido,suporte
+mensagem de erro,suporte
+erro inesperado,suporte
+bug no aplicativo,suporte
+app com bug,suporte
+problema tecnico,suporte
+falha tecnica,suporte
+suporte urgente,suporte
+preciso de ajuda urgente,suporte
+atendimento urgente,suporte
+falar com humano,suporte
+falar com pessoa,suporte
+nao quero falar com robo,suporte
+quero atendimento humano,suporte
+conectar com atendente,suporte
+ligar para suporte,suporte
+telefone do suporte,suporte
+numero do suporte,suporte
+contato do suporte,suporte
+central de atendimento,suporte
+central de ajuda,suporte
+canal de atendimento,suporte
+abrir chamado,suporte
+criar chamado,suporte
+registrar problema,suporte
+abrir ticket,suporte
+ticket de suporte,suporte
+acompanhar chamado,suporte
+status do chamado,suporte
+ver chamado,suporte
+consultar chamado,suporte
+chamado aberto,suporte
+chamado pendente,suporte
+chamado em andamento,suporte
+chamado resolvido,suporte
+chamado fechado,suporte
+erro de login,suporte
+problema de login,suporte
+nao consigo fazer login,suporte
+falha no login,suporte
+login nao funciona,suporte
+erro de acesso,suporte
+problema de acesso,suporte
+acesso bloqueado,suporte
+nao consigo entrar na conta,suporte
+conta inacessivel,suporte
+erro na conta,suporte
+problema na conta,suporte
+conta com erro,suporte
+duvida sobre sistema,suporte
+duvida sobre app,suporte
+duvida geral,suporte
+informacao sobre sistema,suporte
+informacao sobre aplicativo,suporte
+preciso de informacoes,suporte
+quero tirar duvida,suporte
+me ajuda com isso,suporte
+pode me ajudar,suporte
+preciso resolver problema,suporte
+quero resolver erro,suporte
+me ajuda com erro,suporte
+resolver problema tecnico,suporte
+resolver falha,suporte
+resolver bug,suporte
+app nao abre,suporte
+aplicativo nao abre,suporte
+app fechando sozinho,suporte
+aplicativo travando,suporte
+app lento,suporte
+aplicativo lento,suporte
+problema de desempenho,suporte
+sistema lento,suporte
+erro ao carregar,suporte
+falha ao carregar,suporte
+carregamento infinito,suporte
+tela travada,suporte
+erro na tela,suporte
+problema na interface,suporte
+
+

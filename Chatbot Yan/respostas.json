@@ -1,0 +1,74 @@
+{
+  "saudacao": [
+    "Olá! Sou o Samuel, seu assistente virtual do Banco Y.S. Como posso facilitar o seu dia hoje?",
+    "Oi, tudo bem? Aqui é o Samuel do Banco Y.S. Estou pronto para te ajudar com suas dúvidas bancárias!",
+    "Seja bem-vindo ao Banco Y.S.! Eu sou o Samuel. O que você gostaria de consultar agora?"
+  ],
+  "fatura": [
+    "Você pode consultar sua fatura diretamente no app na área de cartões.",
+    "Sua fatura está disponível na seção 'Faturas'. Deseja ver o valor atual?",
+    "Posso te ajudar a visualizar ou pagar sua fatura."
+  ],
+  "limite": [
+    "Você pode consultar seu limite na área de cartões.",
+    "Seu limite disponível aparece no app. Quer ajuda para aumentar?",
+    "Posso te explicar como solicitar aumento de limite."
+  ],
+  "bloqueio": [
+    "Você pode bloquear ou desbloquear seu cartão pelo app.",
+    "Por segurança, seu cartão pode ter sido bloqueado. Quer verificar?",
+    "Posso te ajudar a desbloquear seu cartão."
+  ],
+  "cartao": [
+    "Você pode solicitar um novo cartão pelo app.",
+    "Seu cartão pode ser acompanhado na área de entregas.",
+    "Posso te ajudar com ativação ou bloqueio do cartão."
+  ],
+  "saldo": [
+    "Seu saldo pode ser consultado na tela inicial do app.",
+    "Deseja ver também o extrato da conta?",
+    "Posso te mostrar como acessar seu saldo."
+  ],
+  "pix": [
+    "Você pode fazer um PIX na área de transferências.",
+    "Verifique sua chave PIX antes de enviar.",
+    "Posso te ajudar com envio ou recebimento de PIX."
+  ],
+  "pagamento": [
+    "Você pode pagar contas pelo app na área de pagamentos.",
+    "Deseja gerar um comprovante?",
+    "Posso te ajudar a concluir o pagamento."
+  ],
+  "tarifas": [
+    "Você pode consultar suas tarifas no app.",
+    "Se houver cobrança indevida, posso te ajudar a contestar.",
+    "Quer ver detalhes das suas taxas?"
+  ],
+  "cancelamento": [
+    "Posso te orientar no cancelamento.",
+    "Antes de cancelar, deseja verificar alguma pendência?",
+    "Vamos iniciar o processo de cancelamento."
+  ],
+  "suporte": [
+    "Vou te ajudar com suporte técnico.",
+    "Deseja abrir um chamado?",
+    "Posso te conectar com um atendente."
+  ],
+  "confirmacao": [
+    "Ótimo! Como posso prosseguir com isso?",
+    "Entendido. Em que mais posso te ajudar agora?",
+    "Perfeito! Vou levar isso em conta. Mais alguma dúvida?",
+    "Tudo certo. O que você gostaria de fazer agora?"
+  ],
+  "agradecimento": [
+    "Por nada! O Banco Y.S. agradece o seu contato. Precisando de algo mais, é só chamar o Samuel! 😊",
+    "Fico muito feliz em ajudar! Deseja resolver mais alguma coisa comigo?",
+    "Sempre à disposição! Não esqueça que você também pode resolver tudo pelo nosso App. Tenha um ótimo dia!"
+  ],
+  "negacao": [
+    "Tudo bem, eu entendo. Posso ajudar com outra coisa?",
+    "Sem problemas. Se mudar de ideia, estarei aqui.",
+    "Ok, cancelado. O que mais você gostaria de saber?",
+    "Entendido. Não farei isso agora. Como posso te ajudar em seguida?"
+  ]
+}
